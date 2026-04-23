@@ -10,7 +10,13 @@
             "request": "launch",
             "program": "${file}",
             "console": "integratedTerminal",
-            "args": "--url https://example.com --keywords [\"专业团队\"] --filters {\"办公地点\": \"北京\"} --button \"搜索\""
+            "args": [
+                "--url", "https://www.dacheng.com/",
+                "--region", "北京",
+                "--intro-keywords", "法官,法院",
+                "--menu-candidates", "专业团队,律师团队",
+                "--location-label-candidates", "办公地点,工作地点"
+            ]
         }
     ]
 }
